@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bogeum | Metal heat treatment in Gimhae, Korea</title>
+<meta name="description" content="Bogeum is a metal heat treatment company in Gimhae, South Korea. We heat-treat machined parts for automobiles, agricultural machinery and construction equipment.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Bogeum | Metal heat treatment in Gimhae, Korea">
+<meta property="og:description" content="Heat treatment of machined parts for automobiles, agricultural machinery and construction equipment.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e23c0a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ffe2a0' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Bogeum","alternateName":"보금","description":"Metal heat treatment","address":{"@type":"PostalAddress","addressCountry":"KR","addressRegion":"Gyeongsangnam-do","addressLocality":"Gimhae-si","streetAddress":"17-17, Hagye-ro 240beon-gil, Jinyeong-eup","postalCode":"50871"}}
+</script>
+<script>document.documentElement.className='js'</script>
+<style>
+:root{--ink:#12202a;--steel:#dde4e8;--navy:#1a3650;--pad:max(1.25rem,calc((100vw - 1120px)/2))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--steel);color:var(--ink);font:500 1rem/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;height:4.25rem;padding:0 var(--pad);background:#fff;color:var(--ink);border-bottom:1px solid #cfd8de;transition:background-color .25s,color .25s,border-color .25s}
+header::before{content:"";position:absolute;inset:0 0 -2.5rem;z-index:-1;pointer-events:none;opacity:0;background:linear-gradient(rgba(20,8,4,.62),rgba(20,8,4,0));transition:opacity .25s}
+header.over{background:transparent;color:#fff;border-color:transparent}
+header.over::before{opacity:1}
+header a{text-decoration:none}
+header .name{font-size:1.5rem;font-weight:900;letter-spacing:-.04em}
+nav{display:flex;gap:clamp(1.1rem,2.6vw,2.25rem)}
+nav a{font-weight:600;padding:.5rem 0}
+nav a:hover{text-decoration:underline;text-underline-offset:.4em}
+
+/* 첫 화면: 가열, 담금질, 뜨임 */
+#story{position:relative;background:#a82405;color:#fff}
+.js #story{height:340vh}
+.stage{position:relative}
+.js .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:none}
+.js #gl{display:block}
+.panel{padding:6rem var(--pad) 3rem}
+.js .panel{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:5rem var(--pad) clamp(1.75rem,4vh,3rem)}
+.js .panel:not(:first-of-type){opacity:0;visibility:hidden}
+h1{font-weight:900;font-size:clamp(6rem,17vw,15rem);line-height:.95;letter-spacing:-.07em;margin-left:-.045em}
+.js h1{position:relative;z-index:-1}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem 3rem;flex-wrap:wrap;margin-top:clamp(1.5rem,4vh,3rem)}
+.foot p{font-size:clamp(1.1rem,1.5vw,1.3rem);font-weight:700;line-height:1.45;letter-spacing:-.02em}
+.btn{display:inline-block;background:#fff;color:#12202a;text-decoration:none;font-weight:800;font-size:1rem;padding:.8rem 1.4rem}
+.btn:hover{background:#12202a;color:#fff}
+.big{font-size:clamp(2.75rem,6.4vw,5.5rem);font-weight:900;line-height:1.08;letter-spacing:-.05em;margin-left:-.04em}
+.panel .d{font-size:clamp(1rem,1.3vw,1.15rem);font-weight:600;line-height:1.6;max-width:24em;margin-top:1rem}
+.temp{font-size:clamp(1.1rem,1.6vw,1.4rem);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-bottom:.35rem}
+.eg{font-size:.875rem;margin-top:1rem;opacity:.85}
+
+/* 처리 품목 */
+#parts{padding:6.25rem 0 clamp(3.5rem,9vh,5.5rem);overflow:hidden}
+#parts h2,#process h2{font-size:clamp(1.2rem,1.7vw,1.5rem);font-weight:800;letter-spacing:-.03em;padding:0 var(--pad)}
+.parts{margin-top:1.25rem}
+.parts li{padding:0 var(--pad);font-size:clamp(2.6rem,6.6vw,5.75rem);font-weight:900;line-height:1.25;letter-spacing:-.05em;white-space:nowrap;--h:50%;
+ color:transparent;background:linear-gradient(90deg,#12202a 0 33%,#5f93b8 38%,#2c4f9e 42%,#6b2f7d 46%,#b3441c 50%,#ff7a22 55%,#ffc145 61%,#ff7a22 67%,#12202a 75%) var(--h) 0/400% 100%;-webkit-background-clip:text;background-clip:text}
+
+/* 공정과 설비 탭 */
+#process{background:#fff;padding:6.25rem 0 5.5rem}
+.tabs{display:flex;gap:0 2rem;margin:1.5rem var(--pad) 0;border-bottom:1px solid #cfd8de;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;font-family:inherit;font-size:1.125rem;font-weight:700;line-height:1.4;letter-spacing:-.02em;color:#566773;background:none;border:0;border-bottom:3px solid transparent;padding:.85rem 0;cursor:pointer}
+.tabs button:hover{color:var(--navy)}
+.tabs button[aria-selected=true]{color:var(--navy);border-color:var(--navy)}
+.tabs button:focus-visible,.thumbs button:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
+.item{display:grid;grid-template-columns:1.45fr 1fr;gap:2rem 3.5rem;margin:2rem var(--pad) 0;align-items:start}
+.photo{aspect-ratio:3/2;background:var(--steel);display:grid;place-items:center;overflow:hidden;color:#4a5b67;font-weight:600}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:.5rem;margin-top:.5rem;flex-wrap:wrap}
+.thumbs button{width:5.5rem;aspect-ratio:3/2;padding:0;border:3px solid transparent;background:var(--steel);cursor:pointer}
+.thumbs button[aria-current=true]{border-color:var(--navy)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.item h3{margin:0;font-size:clamp(1.5rem,2.4vw,2rem);font-weight:800;letter-spacing:-.04em;line-height:1.3}
+.item p{margin-top:.6rem}
+.item dl{margin-top:1.4rem;border-top:2px solid var(--navy)}
+.item dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.75rem 0;border-bottom:1px solid #cfd8de}
+.item dt{color:#566773}.item dd{font-weight:600}
+/* 확인 필요 표시: 내용을 채우면 class="todo"를 지우세요 */
+.todo{color:#8a5200;text-decoration:underline dashed 2px;text-underline-offset:.3em}
+#contact .todo{color:#ffd68a}
+
+/* 문의 */
+#contact{background:var(--navy);color:#fff;padding:6.25rem var(--pad) 2rem}
+#contact h2{font-size:clamp(2.1rem,4.2vw,3.5rem);font-weight:800;letter-spacing:-.05em;line-height:1.15}
+.cols{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:2.5rem clamp(2rem,5vw,5rem);margin-top:clamp(1.75rem,5vh,3rem)}
+.cols h3{margin:0 0 .5rem;font-size:1.0625rem;font-weight:800}
+.cols .l{font-size:clamp(1.15rem,1.5vw,1.35rem);font-weight:800;letter-spacing:-.03em;line-height:1.4}
+.cols .l+.l{margin-top:.35rem}
+.maps{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.9rem;font-weight:700}
+footer{margin-top:clamp(2.5rem,7vh,4.5rem);font-weight:700}
+@media(max-width:800px){
+ h1{font-size:30vw}
+ .cols{grid-template-columns:1fr}
+ .item{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:420px){nav{gap:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 영문 글자 폭에 맞춘 크기 */
+body{word-break:normal}
+h1{font-size:clamp(4.5rem,10vw,9rem);line-height:1.1;letter-spacing:-.055em}
+.parts li{font-size:clamp(1.35rem,5vw,4.25rem);line-height:1.35;letter-spacing:-.045em}
+.big,#contact h2{letter-spacing:-.045em}
+@media(max-width:800px){h1{font-size:21vw}}
+@media(max-width:420px){header .name{font-size:1.2rem}nav{gap:.7rem}nav a{font-size:.875rem}}
+</style>
+</head>
+<body>
+<header class="over"><a class="name" href="#story">Bogeum</a><nav aria-label="Main menu"><a href="#parts">Parts</a><a href="#process">Processes</a><a href="#contact">Contact</a><a href="index.html" lang="ko" hreflang="ko" aria-label="한국어">KO</a></nav></header>
+<main>
+<section id="story" aria-label="About Bogeum">
+ <div class="stage">
+  <div class="panel"><h1>Bogeum</h1>
+   <div class="foot"><p>Heat treatment for automotive, agricultural<br>and construction equipment parts.</p><a class="btn" href="#contact">Request a quote</a></div></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="panel"><p class="temp" aria-hidden="true"></p><p class="big">Heat</p><p class="d">Heating steel until it glows red changes its internal structure.</p><p class="eg">A general example of quenching and tempering carbon steel.</p></div>
+  <div class="panel"><p class="temp" aria-hidden="true"></p><p class="big">Quench</p><p class="d">Cooling the hot steel quickly makes it hard.</p></div>
+  <div class="panel"><p class="temp" aria-hidden="true"></p><p class="big">Temper</p><p class="d">Reheating at a lower temperature makes the steel less brittle. The surface takes on colors like these depending on the temperature.</p></div>
+ </div>
+</section>
+
+<section id="parts"><h2>Parts we heat-treat</h2>
+ <ul class="parts"><li>Automotive parts</li><li>Agricultural machinery parts</li><li>Construction equipment parts</li></ul></section>
+
+<section id="process"><h2>Processes and equipment</h2>
+ <div class="tabs" role="tablist" aria-label="Processes and equipment"></div>
+ <div class="item" id="item" role="tabpanel" tabindex="-1"></div>
+ <noscript><p style="padding:0 var(--pad)">Please contact us about our processes and equipment.</p></noscript></section>
+
+<section id="contact"><h2>Work with us</h2>
+ <div class="cols">
+  <div><h3>Request a quote</h3>
+   <!-- e.g. <p class="l"><a href="tel:+82550000000">+82-55-000-0000</a></p> -->
+   <p class="l todo">Phone number needed</p>
+   <!-- e.g. <p class="l"><a href="mailto:ADDRESS">ADDRESS</a></p> -->
+   <p class="l todo">Email needed</p></div>
+  <div><h3>Please include</h3><ul><li>Part name and material</li><li>Quantity and target delivery date</li><li>Required hardness and case depth</li><li>Drawings or photos of the part</li></ul></div>
+  <div><h3>Location</h3><p class="l">17-17, Hagye-ro 240beon-gil,<br>Jinyeong-eup, Gimhae-si,<br>Gyeongsangnam-do 50871,<br>Republic of Korea</p>
+   <div class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=경남 김해시 진영읍 하계로240번길 17-17" target="_blank" rel="noopener">Google Maps</a><a href="https://map.naver.com/p/search/경남 김해시 진영읍 하계로240번길 17-17" target="_blank" rel="noopener">Naver Map</a></div></div>
+ </div>
+ <footer>Bogeum, CEO <span class="todo">name spelling needed</span></footer></section>
+</main>
+
+<script>
+/* ===== 공정과 설비 (영문): 여기만 고치면 됩니다 =====
+   한국어판(index.html)의 ITEMS와 같은 방식입니다. 사진은 같은 images 폴더를 함께 씁니다.
+   이름, 설명, 정보의 내용만 영어로 적으세요. */
+var ITEMS = [
+  {
+    이름: 'Process 1',
+    설명: '',
+    사진: [],
+    정보: { 'Equipment': '', 'Units': '', 'Max. part size': '', 'Max. weight': '' }
+  },
+  {
+    이름: 'Process 2',
+    설명: '',
+    사진: [],
+    정보: { 'Equipment': '', 'Units': '', 'Max. part size': '', 'Max. weight': '' }
+  },
+  {
+    이름: 'Inspection',
+    설명: '',
+    사진: [],
+    정보: { 'Equipment': '', 'Units': '', 'Inspection items': '' }
+  }
+];
+</script>
+<script>
+(function(){
+ var bar=document.querySelector('.tabs'),box=document.getElementById('item');
+ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+ function fill(e,v){if(v)e.textContent=v;else e.appendChild(el('span','todo','To be confirmed'));return e}
+ function pic(src,alt){var i=new Image();i.alt=alt;i.src=src;return i}
+ var tabs=ITEMS.map(function(it,n){
+  var b=el('button','',it.이름);b.type='button';b.id='tab'+n;b.setAttribute('role','tab');b.setAttribute('aria-controls','item');
+  b.onclick=function(){show(n)};
+  b.onkeydown=function(e){var d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();var k=(n+d+ITEMS.length)%ITEMS.length;show(k);tabs[k].focus()}};
+  return bar.appendChild(b)});
+ function show(n){
+  var it=ITEMS[n],ph=it.사진||[];
+  tabs.forEach(function(b,k){b.setAttribute('aria-selected',k===n);b.tabIndex=k===n?0:-1});
+  box.setAttribute('aria-labelledby','tab'+n);box.textContent='';
+  var L=el('div'),F=el('div','photo'),R=el('div'),T=el('div','thumbs');
+  function big(k){F.textContent='';if(!ph[k]){F.textContent='Photo coming soon';return}
+   var i=pic(ph[k],it.이름+', photo '+(k+1));i.onerror=function(){F.textContent='Photo not found: '+ph[k]};F.appendChild(i);
+   [].forEach.call(T.children,function(b,j){b.setAttribute('aria-current',j===k)})}
+  if(ph.length>1)ph.forEach(function(p,k){var b=el('button');b.type='button';b.setAttribute('aria-label','Show photo '+(k+1));b.appendChild(pic(p,''));b.onclick=function(){big(k)};T.appendChild(b)});
+  L.appendChild(F);if(ph.length>1)L.appendChild(T);big(0);
+  R.appendChild(el('h3','',it.이름));R.appendChild(fill(el('p'),it.설명));
+  var d=el('dl');Object.keys(it.정보||{}).forEach(function(k){var w=el('div');w.appendChild(el('dt','',k));w.appendChild(fill(el('dd'),it.정보[k]));d.appendChild(w)});R.appendChild(d);
+  box.appendChild(L);box.appendChild(R);
+ }
+ if(ITEMS.length)show(0);
+})();
+</script>
+<script id="fs" type="x-shader/x-fragment">
+precision highp float;
+uniform vec2 R,O;uniform float t,T,S,K,E,W,ax,ay;
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float hash(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
+float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*noise(p);p=p*2.03+7.1;a*=.5;}return s;}
+float gear(vec3 p){
+ float r=length(p.xy),a=atan(p.y,p.x),s=6.28318/24.;
+ float b=mod(a+s*.5,s)-s*.5;vec2 q=r*vec2(cos(b),sin(b));
+ float hw=mix(.083,.04,clamp((q.x-.98)/.22,0.,1.));
+ float d=min(r-1.,max((abs(q.y)-hw)*.94,q.x-1.2));
+ float s6=6.28318/6.;b=mod(a+s6*.5,s6)-s6*.5;q=r*vec2(cos(b),sin(b));
+ d=max(d,.115-length(q-vec2(.62,0.)));
+ float bore=min(r-.24,max(abs(p.x)-.06,abs(p.y-.2)-.12));
+ d=max(d,-bore);
+ float h=.25-.13*smoothstep(.39,.43,r)*(1.-smoothstep(.82,.86,r));
+ vec2 w=vec2(d,abs(p.z)-h)+.022;
+ return (min(max(w.x,w.y),0.)+length(max(w,0.))-.022)*.75;
+}
+vec3 temper(float x){
+ vec3 c=vec3(.62,.66,.69);
+ c=mix(c,vec3(.95,.78,.38),smoothstep(195.,225.,x));
+ c=mix(c,vec3(.86,.5,.12),smoothstep(228.,248.,x));
+ c=mix(c,vec3(.62,.17,.12),smoothstep(250.,268.,x));
+ c=mix(c,vec3(.38,.09,.5),smoothstep(268.,284.,x));
+ c=mix(c,vec3(.08,.2,.8),smoothstep(286.,303.,x));
+ return mix(c,vec3(.25,.58,.85),smoothstep(308.,330.,x));
+}
+vec3 glowc(float k){return mix(mix(vec3(.5,.02,0.),vec3(1.,.2,.01),smoothstep(0.,.45,k)),vec3(1.,.72,.26),smoothstep(.45,1.,k));}
+float env(vec3 d){
+ float v=.1+.25*smoothstep(-.4,1.,d.y);
+ v+=1.5*smoothstep(.55,.72,d.y)*smoothstep(.9,.2,abs(d.x-.2));
+ v+=1.1*smoothstep(.16,.04,abs(d.x+.62))*smoothstep(-.6,.1,d.y);
+ v+=.6*smoothstep(.22,.05,abs(d.x-.75));
+ return v;}
+void main(){
+ vec2 uv=(gl_FragCoord.xy-.5*R)/R.y,v=(uv-O)/S;
+ vec3 ro=vec3(0,0,-4.4),rd=normalize(vec3(v,1.75));
+ mat2 A=rot(ax),B=rot(ay),C=rot(t*.16);
+ float z=3.,m=9.,d=1.;bool hit=false;vec3 p;
+ if(length(v)<.72)for(int i=0;i<90;i++){
+  p=ro+rd*z;p.yz=A*p.yz;p.xz=B*p.xz;p.xy=C*p.xy;
+  d=gear(p);m=min(m,d/z);if(d<.0012*z){hit=true;break;}z+=d;if(z>6.2)break;}
+ float hot=smoothstep(330.,720.,T);
+ vec4 o=vec4(0);
+ if(hit){
+  vec2 e=vec2(.0015,0);
+  vec3 n=normalize(vec3(gear(p+e.xyy)-gear(p-e.xyy),gear(p+e.yxy)-gear(p-e.yxy),gear(p+e.yyx)-gear(p-e.yyx)));
+  float r=length(p.xy);
+  float gr=noise(vec2(r*130.,atan(p.y,p.x)*3.));
+  n=normalize(n+vec3(p.xy/max(r,.01),0.)*(gr-.5)*.16*step(.7,abs(n.z)));
+  vec3 q=p;vec3 w=n;w.xy=w.xy*C;w.xz=w.xz*B;w.yz=w.yz*A;
+  q=w;vec3 rf=reflect(rd,q);
+  float f=pow(1.-max(dot(-rd,q),0.),4.);
+  float loc=T-K*105.*(1.-clamp(r/1.2,0.,1.))+(noise(p.xy*3.5)-.5)*(K*16.+hot*110.);
+  vec3 base=mix(vec3(.55,.6,.64),temper(loc),K);
+  float ev=env(rf),df=.35+.65*max(dot(q,normalize(vec3(-.4,.8,-.6))),0.);
+  float ao=clamp(gear(p+n*.12)/.09,.25,1.);
+  vec3 c=base*(ev*.85+df*.42)*ao+f*.35*ev;
+  float k=smoothstep(420.,1010.,loc-110.*smoothstep(.5,1.25,r)*0.-90.*(1.-df)-120.*(1.-ao));
+  vec3 em=glowc(k)*(.5+.75*k)*(.42+.62*df)*(.5+.5*ao);
+  em+=vec3(1.,.6,.25)*ev*ev*.13+vec3(1.,.5,.1)*f*.35;
+  c=mix(c,em,hot);
+  c=c/(1.+max(c-.8,0.)*.5);
+  o=vec4(pow(max(c,0.),vec3(.8)),1.);
+ }else{
+  float g=hot*(.55*exp(-m*30.)+.3*exp(-m*9.))*smoothstep(.72,.5,length(v));
+  o=vec4(vec3(1.,.62,.2)*g,g*.55);
+ }
+ if(E>.01){
+  float s=0.;for(int i=0;i<3;i++){float L=float(i);vec2 g=uv*(7.+L*5.);g.y-=t*(.9+.35*L);g.x+=sin(t*.7+g.y*.8+L)*.3;vec2 id=floor(g);float h=hash(id+L*17.);vec2 c=fract(g)-.5-(vec2(h,fract(h*37.))-.5)*.7;s+=step(.8,h)*smoothstep(.05,.0,length(c*vec2(1.2,.7)))*(.5+.5*sin(t*6.+h*90.));}
+  o.rgb+=vec3(1.,.85,.5)*s*E;o.a=max(o.a,s*E);}
+ if(W>.01){
+  vec2 g=vec2(uv.x*2.2,uv.y*1.5-t*.28);float f=fbm(g+fbm(g*1.6+t*.1)*1.4);
+  float a=smoothstep(.42,.85,f)*W*smoothstep(.62,-.35,uv.y-.1);
+  o=mix(o,vec4(.84,.93,.97,1.),a*.8);}
+ gl_FragColor=o;
+}
+</script>
+<script>
+(function(){
+ var $=function(s){return document.querySelector(s)},story=$('#story'),cv=$('#gl'),temps=[].slice.call(document.querySelectorAll('.temp')),
+ P=[].slice.call(document.querySelectorAll('.panel')),L=[].slice.call(document.querySelectorAll('.parts li')),
+ head=$('header'),dark=true,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ // 장면별 값: 처음, 달구고, 식히고, 다시 달군다
+ var N=[
+  {T:860,S:.76,x:.44,y:.0,ax:-.5,ay:.62,K:0,E:1,W:0,b:[226,60,10],e:[112,17,3],f:255},
+  {T:900,S:.84,x:.42,y:-.03,ax:-.2,ay:.85,K:0,E:1,W:0,b:[240,82,14],e:[140,24,4],f:255},
+  {T:60,S:.8,x:.41,y:-.03,ax:-.75,ay:.3,K:0,E:0,W:1,b:[22,92,122],e:[6,32,48],f:255},
+  {T:306,S:.82,x:.41,y:-.03,ax:-.28,ay:.45,K:1,E:0,W:0,b:[236,241,243],e:[196,208,215],f:18}];
+ function sm(a,b,x){x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)}
+ var gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'high-performance'}),U={},pr;
+ if(gl){
+  var mk=function(ty,s){var h=gl.createShader(ty);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));return h};
+  pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
+  gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,$('#fs').textContent));gl.linkProgram(pr);
+  if(gl.getProgramParameter(pr,gl.LINK_STATUS)){gl.useProgram(pr);
+   gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+   var a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+   'R O t T S K E W ax ay'.split(' ').forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
+  }else gl=null}
+ var q=Math.max(1.4,Math.min(devicePixelRatio||1,2)),mx=0,my=0,cx=0,cy=0,start=null,last=0,slow=0;
+ addEventListener('pointermove',function(e){if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
+ function frame(now){
+  requestAnimationFrame(frame);
+  if(start===null)start=now;
+  // 글자에 열이 지나가는 효과
+  L.forEach(function(l){var r=l.getBoundingClientRect(),k=(r.top+r.height/2)/innerHeight;if(k>-.3&&k<1.3)l.style.setProperty('--h',(100*sm(1.05,.1,k)).toFixed(1)+'%')});
+  var h=story.offsetHeight-innerHeight,y=-story.getBoundingClientRect().top;
+  head.classList.toggle('over',dark&&y<h+innerHeight-68);
+  if(y>h+innerHeight)return;
+  var s=Math.max(0,Math.min(1,y/h))*3.25;s=Math.min(3,s);
+  var i=Math.min(2,Math.floor(s)),k=sm(.28,.78,s-i),A=N[i],B=N[i+1],v={};
+  for(var n in A)v[n]=A[n].map?A[n].map(function(c,j){return c+(B[n][j]-c)*k}):A[n]+(B[n]-A[n])*k;
+  if(i===1)v.W=Math.sin(Math.min(1,k*1.0)*Math.PI/2);
+  if(i===2)v.W=1-sm(0,.55,k);
+  // 첫 진입: 차가운 강이 달아오름
+  var on=calm?1:sm(300,3000,now-start);
+  if(i===0||on<1){var c0=[[58,70,80],[16,23,29]];v.T=40+(v.T-40)*on;v.E*=on;
+   v.b=v.b.map(function(c,j){return c0[0][j]+(c-c0[0][j])*on});v.e=v.e.map(function(c,j){return c0[1][j]+(c-c0[1][j])*on})}
+  var w=innerWidth,H=cv.clientHeight,as=w/H,mob=as<.95;
+  var x=mob?.06*as:v.x*as*.62,yy=mob?.16:v.y,S=mob?v.S*as*.95:v.S*Math.min(1,as/1.35);
+  var rg=function(c){return 'rgb('+c.map(Math.round).join()+')'};
+  story.style.background='radial-gradient(circle at '+(50+100*x/as)+'% '+(50-100*yy)+'vh,'+rg(v.b)+','+rg(v.e)+' 95vmax)';
+  story.style.backgroundAttachment='fixed';
+  story.style.color=v.f>136?'#fff':'#12202a';dark=v.f>136;
+  P.forEach(function(p,j){var o=1-sm(.26,.44,Math.abs(s-j));p.style.opacity=o;p.style.visibility=o<.01?'hidden':'visible';p.style.transform=calm?'':'translateY('+((j-s)*9).toFixed(2)+'vh)'});
+  var tx='About '+Math.round(v.T/10)*10+'°C';temps.forEach(function(e){if(e.textContent!==tx)e.textContent=tx});
+  if(!gl||y>h+innerHeight)return;
+  // 느린 기기에서는 해상도를 낮춤
+  var dt=now-last;last=now;if(dt>34&&dt<400)slow++;else slow=Math.max(0,slow-1);if(slow>25&&q>.6){q*=.8;slow=0}
+  var W=Math.round(w*q),Z=Math.round(H*q);if(cv.width!==W||cv.height!==Z){cv.width=W;cv.height=Z;gl.viewport(0,0,W,Z)}
+  cx+=(mx-cx)*.06;cy+=(my-cy)*.06;
+  gl.uniform2f(U.R,W,Z);gl.uniform2f(U.O,x,yy);
+  gl.uniform1f(U.t,calm?2:(now-start)/1000);gl.uniform1f(U.T,v.T);gl.uniform1f(U.S,S);gl.uniform1f(U.K,v.K);gl.uniform1f(U.E,v.E);gl.uniform1f(U.W,v.W);
+  gl.uniform1f(U.ax,v.ax+cy*.35);gl.uniform1f(U.ay,v.ay+cx*.5);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+ }
+ requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
